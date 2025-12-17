@@ -143,7 +143,7 @@ Early testing and simulations suggest **improved preparedness** and **potential 
 ## 📂 Repository & Demo
 
 - **GitHub Repository:** *[GitHub](https://github.com/MeenalSinha/AQUA-Intel)*  
-- **Prototype Demo:** *(add demo link or screenshots)*
+- **Prototype Demo:** *[Netlify](https://aqua-intel.netlify.app/)*
 
 ---
 
